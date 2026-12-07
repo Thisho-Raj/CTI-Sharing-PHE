@@ -1,0 +1,5 @@
+pandas
+phe
+fastapi
+uvicorn[standard]
+requests

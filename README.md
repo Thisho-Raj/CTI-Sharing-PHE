@@ -54,7 +54,7 @@ python client_simulation.py    # three organizations upload data/orgN_logs.csv
 ```
 
 In the dashboard, paste `viewer_api_key` from `keys/server_secrets.json`. IoCs appear as
-shortened hashes. To name them, open "Identify known IP addresses", paste `sharing_secret`
+shortened hashes. To name them, click "Identify IPs", paste `sharing_secret`
 from `keys/org_secrets.json`, and list the addresses to look for. Matching happens in the browser.
 
 To start over with empty totals, stop the server and delete `data/state.json`.
